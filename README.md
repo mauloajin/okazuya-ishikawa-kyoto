@@ -1,0 +1,1 @@
+# okazuya-ishikawa-kyoto
