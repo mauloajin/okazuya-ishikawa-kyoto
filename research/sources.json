@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "お数家いしかわ｜京都四条烏丸 おばんざい和食居酒屋",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-22:00",
+      "月曜日の営業時間": "11:30-13:30, 17:00-22:00",
+      "火曜日の営業時間": "11:30-13:30, 17:00-22:00",
+      "水曜日の営業時間": "17:00-22:00",
+      "木曜日の営業時間": "11:30-13:30, 17:00-22:00",
+      "金曜日の営業時間": "11:30-13:30, 17:00-22:00",
+      "土曜日の営業時間": "17:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=18123349530452774418"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=18123349530452774418",
+    "https://okazuya-ishikawa.com/okazuya/",
+    "https://tabelog.com/kyoto/A2601/A260201/26005542/"
+  ],
+  "photoSource": {
+    "folder": "1zwcbMI4k6hKC2jcJMOjdkcEV8un8m7K7",
+    "hero": {
+      "driveId": "1ItLECCNf_wYEzIVwEfDB_CI169cVgPTc",
+      "title": "640x640_rect_d5abff31bb8dbea07121dbe05d246b78.jpg",
+      "width": 640,
+      "height": 359
+    },
+    "detail": {
+      "driveId": "16BkIKoFlPOFRA0wzq__FTD9FfJZTfIAN",
+      "title": "IMG_6328.PNG",
+      "width": 1179,
+      "height": 864
+    }
+  },
+  "omissions": [
+    "投稿には平日ランチ・喫煙可情報もあるが公式店舗ページは夜のみ。ランチ・喫煙条件はGoogle/店舗確認まで掲載保留。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "公式は水曜・第3第4木曜休、Googleは水曜夕食あり・木曜昼夜あり。通常時間はGoogle優先、臨時休業を店舗確認する案内。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
